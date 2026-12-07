@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Girish Kusanuramath</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+<main>
+<section id="contact" class="sec">
+  <h2 class="title">Contact</h2>
+  <div class="contact">
+    <form id="form" class="glass" novalidate>
+      <div class="field"><input id="fn" type="text" placeholder=" " autocomplete="name"><label for="fn">Your name</label><small></small></div>
+      <div class="field"><input id="fe" type="email" placeholder=" " autocomplete="email"><label for="fe">Email address</label><small></small></div>
+      <div class="field"><textarea id="fm" rows="4" placeholder=" "></textarea><label for="fm">Message</label><small></small></div>
+      <button class="btn primary" type="submit">Send message</button>
+      <p class="ok" id="ok" role="status">Opening your email app. Just press send to deliver the message.</p>
+    </form>
+    <aside class="links">
+      <div class="profile glass"><img data-photo alt="Profile photo"><h3 data-name></h3><p data-role></p></div>
+      <a class="glass magnetic" data-link="email"></a>
+      <a class="glass magnetic" data-link="linkedin"></a>
+      <a class="glass magnetic" data-link="github"></a>
+    </aside>
+  </div>
+</section>
+</main>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
